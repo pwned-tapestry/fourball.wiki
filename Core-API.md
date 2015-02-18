@@ -1,4 +1,4 @@
-##### Get Courses and Tee Times
+## Get Courses and Tee Times
 ```
 /api/getCoursesWithTeeTimes
 ```
