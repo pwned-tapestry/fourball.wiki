@@ -35,7 +35,7 @@ id | _id value for golf course
 
 
 | Field name | Description |
-| -- | -- |
+| ---------- | ----------- |
 | name | String - Golf Course Name |
 | description | String - Short description of facility |
 | address | String - Short address (City, ST) |
