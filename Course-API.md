@@ -50,7 +50,7 @@ id | _id value for golf course
 /api/course/:id
 ```
 | Field name | Description |
-| -- | -- |
+| ---------- | ----------- |
 | :id |  [Param] Course _id as Mongo ObjectId - Passed as parameter |
 | [name] | String - new name |
 | [description] | String - new description |
