@@ -22,7 +22,7 @@
 /api/user
 ```
 | Field name | Description |
-| -- | -- |
+| ---------- | ----------- |
 | cell | String - cell number |
 | first | String - first name |
 | last | String - last name |
@@ -35,7 +35,7 @@
 /api/user/:cell
 ```
 | Field name | Description |
-| -- | -- |
+| ---------- | ----------- |
 | :cell | [Param] String - cell used to find user |
 | [cell] | String - new cell number |
 | [first] | String - new first name |
