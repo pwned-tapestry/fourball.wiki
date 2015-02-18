@@ -23,7 +23,7 @@ TeeTime:
 /api/schedule/:id/:date/:start/:end
 ```
 | Field name | Description |
-| -- | -- |
+| ---------- | ----------- |
 | :id | [Param] ObjectId    - CourseId |
 | :date | [Param] String    - date in 'MMDDYYYY' format|
 | :start | [Param] String   - start time in 'HHMM' format|
@@ -36,7 +36,7 @@ TeeTime:
 /api/schedule
 ```
 | Field name | Description |
-| -- | -- |
+| ---------- | ----------- |
 | id | ObjectId - Course._id |
 | date | String - date in 'MMDDYYYY' format |
 | start | String - first teetime in 'HHMM' format |
