@@ -19,9 +19,9 @@
 /api/course/:id         - get course by id
 ```
 
-| Parameter | Description |
-| -- | -- |
-| id | _id value for golf course |
+Parameter | Description
+--------- | -----------
+id | _id value for golf course
 
 ##### Returns
 
