@@ -1,6 +1,6 @@
 ## Get Courses and Tee Times
 ```
-/api/getCoursesWithTeeTimes
+/api/coursesWithTeeTimes
 ```
 
 ##### Returns
