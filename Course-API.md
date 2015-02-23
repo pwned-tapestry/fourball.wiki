@@ -15,8 +15,12 @@
 #### GET
 
 ```
-/api/course             - get all courses
-/api/course/:id         - get course by id
+/api/course                  - get all courses
+/api/course/:id              - get course by id
+/api/course/sortedCourses    - expects request.body, an object:
+                             {miles: num, limit: num, coordinates [num, num]}; 
+                             returns JSON, in an ordered array, with
+                             "limit" courses within "miles" miles, from the specified coordinate.
 ```
 
 Parameter | Description
