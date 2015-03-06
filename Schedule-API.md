@@ -23,10 +23,10 @@ TeeTime:
 ```
 /api/schedule
 
+```
 ##### Returns
 (error, schedules)
 
-```
 ```
 /api/schedule/:id/:date
 /api/schedule/:id/:date/:start/:end
