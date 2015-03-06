@@ -23,6 +23,9 @@ TeeTime:
 ```
 /api/schedule
 
+##### Returns
+(error, schedules)
+
 ```
 ```
 /api/schedule/:id/:date
