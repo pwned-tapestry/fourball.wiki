@@ -30,6 +30,8 @@ TeeTime:
 ```
 (error, schedules)
 ```
+
+
 ###### List all schedules for a course on given date
 ```
 /api/schedule/:id/:date
@@ -42,6 +44,7 @@ TeeTime:
 ```
 (error, schedule)
 ```
+
 
 ###### List all schedules for a course on given date between a start and end time
 ```
@@ -75,6 +78,7 @@ TeeTime:
 ```
 (error, schedule object with populated teetimes)
 ```
+
 
 ###### Send a confirmation SMS using the Twilio API
 ```
