@@ -21,6 +21,9 @@ TeeTime:
 
 #### GET
 ```
+/api/schedule
+
+```
 /api/schedule/:id/:date
 /api/schedule/:id/:date/:start/:end
 ```
