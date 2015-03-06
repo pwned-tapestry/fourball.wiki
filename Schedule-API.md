@@ -43,6 +43,7 @@ TeeTime:
 #### POST
 ```
 /api/schedule
+/api/schedule/search
 ```
 | Field name | Description |
 | ---------- | ----------- |
