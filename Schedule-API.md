@@ -11,11 +11,13 @@
 TeeTime:
     {
       time: String          - military time 'HHMM' format
-      user: ObjectId        - user._id
-      players: Number       - number of players
+      reserved: Boolean     - default: false
+      reservedBy: String    - mobile phone number
+      numPlayers: Number    - default 4 
+      players: [String]     - mobile phone numbers of invitees
     }
 ```
-* TeeTime.user = null when available / user._id when booked
+* TeeTime.reserved = false when available true when booked
 
 #### GET
 ```
