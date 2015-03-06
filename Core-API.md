@@ -1,4 +1,6 @@
-## Get Courses and Tee Times
+## Get
+###### List all schedules with available tee times
+
 ```
 /api/coursesWithTeeTimes
 ```
