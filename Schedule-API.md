@@ -72,8 +72,11 @@ TeeTime:
 | interval | Number - time in minutes betweeen teetimes |
 
 ##### Returns
+```
 (error, schedule object with populated teetimes)
+```
 
+###### Send a confirmation SMS using the Twilio API
 ```
 /api/schedule/twilioConfirmation
 ```
