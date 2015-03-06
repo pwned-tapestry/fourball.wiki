@@ -27,7 +27,8 @@ TeeTime:
 ```
 ##### Returns
 
-```(error, schedules)
+```
+(error, schedules)
 ```
 ###### List all schedules for a course on given date
 ```
