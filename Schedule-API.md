@@ -37,7 +37,7 @@ TeeTime:
 | :date | [Param] String    - date in 'MMDDYYYY' format|
 | :start | [Param] String   - start time in 'HHMM' format|
 | :end | [Param] String     - end time in 'HHMM' format|
-##### Return
+##### Returns
 (error, schedule)
 
 #### POST
@@ -54,3 +54,4 @@ TeeTime:
 
 ##### Returns
 (error, schedule object with populated teetimes)
+
