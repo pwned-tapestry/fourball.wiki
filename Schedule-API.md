@@ -64,4 +64,4 @@ TeeTime:
 | cell | String - cell phone of mobile app user |
 
 ##### Returns
-(error, 404, "Twillio confirmation message sent.")
+(error, "Twillio confirmation message sent.")
