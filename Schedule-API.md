@@ -26,10 +26,10 @@ TeeTime:
 
 ```
 ##### Returns
-```
-(error, schedules)
-```
 
+```(error, schedules)
+```
+###### List all schedules for a course on given date
 ```
 /api/schedule/:id/:date
 /api/schedule/:id/:date/:start/:end
@@ -41,8 +41,9 @@ TeeTime:
 | :start | [Param] String   - start time in 'HHMM' format|
 | :end | [Param] String     - end time in 'HHMM' format|
 ##### Returns
+```
 (error, schedule)
-
+```
 #### POST
 ```
 /api/schedule
