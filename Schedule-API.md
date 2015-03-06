@@ -43,7 +43,6 @@ TeeTime:
 #### POST
 ```
 /api/schedule
-/api/schedule/search
 ```
 | Field name | Description |
 | ---------- | ----------- |
@@ -56,3 +55,14 @@ TeeTime:
 ##### Returns
 (error, schedule object with populated teetimes)
 
+```
+/api/schedule/search
+```
+
+| Field name | Description |
+| ---------- | ----------- |
+| <property name> | [String] -  |
+
+##### Returns
+
+(error, Thing)
