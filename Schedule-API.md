@@ -61,7 +61,7 @@ TeeTime:
 
 | Field name | Description |
 | ---------- | ----------- |
-| <property name> | [String] -  |
+| property name | [String] -  |
 
 ##### Returns
 
