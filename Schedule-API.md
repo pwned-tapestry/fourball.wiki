@@ -56,17 +56,6 @@ TeeTime:
 (error, schedule object with populated teetimes)
 
 ```
-/api/schedule/search
-```
-
-| Field name | Description |
-| ---------- | ----------- |
-| property name | [String] -  |
-
-##### Returns
-(error, Thing)
-
-```
 /api/schedule/twilioConfirmation
 ```
 | Field name | Description |
