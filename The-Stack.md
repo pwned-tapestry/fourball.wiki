@@ -1,0 +1,1 @@
+Mock up of the app stack
