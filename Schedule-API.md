@@ -61,7 +61,7 @@ TeeTime:
 | Field name | Description |
 | ---------- | ----------- |
 | firstName | String - first name of mobile app user |
-| cell | String - cell phone number of mobile app user |
+| cell | String - cell phone of mobile app user |
 
 ##### Returns
 (error, 404, "Twillio confirmation message sent.")
