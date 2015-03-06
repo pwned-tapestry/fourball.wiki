@@ -1,4 +1,4 @@
-## Get
+#### GET
 ###### List all schedules with available tee times
 
 ```
