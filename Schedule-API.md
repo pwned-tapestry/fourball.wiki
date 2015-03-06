@@ -59,6 +59,7 @@ TeeTime:
 ```
 
 #### POST
+###### Create a new daily course schedule
 ```
 /api/schedule
 ```
@@ -82,4 +83,6 @@ TeeTime:
 | cell | String - cell phone of mobile app user |
 
 ##### Returns
+```
 (error, "Twillio confirmation message sent.")
+```
