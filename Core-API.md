@@ -9,18 +9,20 @@
 ```
 {
   _id: ObjectId
-  courseId: ObjectId    - course._id
-  name:
-  description:
-  address:
+  name: String
+  description: String
+  location: [latitude(Number), longitude(Number)]
+  address: String
   teetimes: [TeeTimes]
 ```
 ```
 TeeTime:
     {
-      time: String              - teetime in 'HHMM'
-      user: ObjectId / null
-      players: number
       _id: ObjectId
+      time: String - teetime in'HHMM's
+      reserved: Boolean 
+      reservedBy: String
+      players: [String] - array of mobile phone numbers of invited players
+      numPlayers: Number - defaults to 4
     }
 ```
