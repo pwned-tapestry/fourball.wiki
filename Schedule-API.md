@@ -33,6 +33,18 @@ TeeTime:
 ###### List all schedules for a course on given date
 ```
 /api/schedule/:id/:date
+```
+| Field name | Description |
+| ---------- | ----------- |
+| :id | [Param] ObjectId    - CourseId |
+| :date | [Param] String    - date in 'MMDDYYYY' format|
+##### Returns
+```
+(error, schedule)
+```
+
+###### List all schedules for a course on given date between a start and end time
+```
 /api/schedule/:id/:date/:start/:end
 ```
 | Field name | Description |
@@ -45,6 +57,7 @@ TeeTime:
 ```
 (error, schedule)
 ```
+
 #### POST
 ```
 /api/schedule
