@@ -20,6 +20,7 @@ TeeTime:
 * TeeTime.reserved = false when available true when booked
 
 #### GET
+## List all schedules for all courses
 ```
 /api/schedule
 
