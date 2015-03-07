@@ -51,15 +51,13 @@ limit | the maximum number of courses to return in the response
 coordinates | a 2d array with the geospatial coordinates of the user's mobile phone
 
 ##### Response
-
+```
 (error, course[s])
-
+```
 #### POST
 ```
 /api/course
 ```
-
-
 
 | Field name | Description |
 | ---------- | ----------- |
@@ -68,9 +66,9 @@ coordinates | a 2d array with the geospatial coordinates of the user's mobile ph
 | address | String - Short address (City, ST) |
 
 ##### Returns
-
+```
 (error, newCourse)
-
+```
 
 #### PUT
 ```
@@ -84,5 +82,6 @@ coordinates | a 2d array with the geospatial coordinates of the user's mobile ph
 | [address] | String - new address |
 
 ##### Returns
-
+```
 (error, Number of rows changed)
+```
