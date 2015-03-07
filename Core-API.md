@@ -53,3 +53,17 @@ Redirects to confirmation page
 ```
 (error, schedule)
 ```
+###### Create a tee time reservation
+```
+/inviteLinks
+```
+
+| Field name | Description |
+| ---------- | ----------- |
+| teetimeId | String - Tee Time Id |
+| cells | [String] Array of cell phone numbers of invited players|
+
+##### Response
+```
+("Invite links sent to friends by Twillio.")
+```
