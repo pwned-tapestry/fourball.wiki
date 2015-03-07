@@ -53,7 +53,7 @@ Redirects to confirmation page
 ```
 (error, schedule)
 ```
-###### Create a tee time reservation
+###### Send SMS with confirmation link to friends
 ```
 /inviteLinks
 ```
