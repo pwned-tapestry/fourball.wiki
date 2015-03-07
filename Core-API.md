@@ -27,7 +27,7 @@ TeeTimes:
     }
 ```
 
-###### List all schedules with available tee times
+###### Confirms invited player's acceptance after clicking on SMS invite link
 
 ```
 /api/teetimes/:teetimeId/:cell
