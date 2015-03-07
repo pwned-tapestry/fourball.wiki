@@ -1,6 +1,4 @@
 ## Course
-
-
 ```
 {
   _id: ObjectId
@@ -11,19 +9,25 @@
 }
 
 ```
+
 ```
 location: {
-    type: [Number]       - 
-    index: '2d'          -
+    type: [Number]       - Array containing longitude and latitude of course
+    index: '2d'          - '2d coordinate' allows querying and store geoJSON, 
   }
 ```
 
 - data attached directly to http body object as JSON data
 
 #### GET
-
+###### List all courses
 ```
-/api/course                  - get all courses
+/api/course
+```
+##### Returns
+```
+(error, courses)
+```
 /api/course/:id              - get course by id
 /api/course/sortedCourses    - expects request.body, an object:
                              {miles: num, limit: num, coordinates [num, num]}; 
