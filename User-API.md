@@ -22,6 +22,7 @@
 /api/user/:cell
 ```
 #### POST
+###### Create a user
 ```
 /api/user
 ```
@@ -29,12 +30,14 @@
 | ---------- | ----------- |
 | cell | String - cell number |
 | first | String - first name |
-| last | String - last name |
 
-###### Returns
+##### Response
+```
 (error, newUser)
+```
 
 #### PUT
+###### Update a user
 ```
 /api/user/:cell
 ```
@@ -43,8 +46,8 @@
 | :cell | [Param] String - cell used to find user |
 | [cell] | String - new cell number |
 | [first] | String - new first name |
-| [last] | String - new last name |
 
-##### Returns
-
+##### Response
+```
 (error, number of rows changed)
+```
