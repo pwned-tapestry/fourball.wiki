@@ -68,7 +68,7 @@ coordinates | a 2d array with the geospatial coordinates of the user's mobile ph
 | description | String - Short description of facility |
 | address | String - Short address (City, ST) |
 
-##### Returns
+##### Response
 ```
 (error, newCourse)
 ```
@@ -85,7 +85,7 @@ coordinates | a 2d array with the geospatial coordinates of the user's mobile ph
 | [description] | String - new description |
 | [address] | String - new address |
 
-##### Returns
+##### Response
 ```
 (error, Number of rows changed)
 ```
