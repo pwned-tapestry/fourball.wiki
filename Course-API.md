@@ -17,14 +17,14 @@ location: {
   }
 ```
 
-- data attached directly to http body object as JSON data
-
 #### GET
 ###### List all courses
+
 ```
 /api/course
 ```
 ##### Response
+
 ```
 (error, courses)
 ```
