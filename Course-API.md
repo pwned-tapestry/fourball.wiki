@@ -57,7 +57,7 @@ coordinates | a 2d array with the geospatial coordinates of the user's mobile ph
 ```
 (error, course[s])
 ```
-#### POST
+###### Create a course
 ```
 /api/course
 ```
