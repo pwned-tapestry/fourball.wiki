@@ -1,4 +1,4 @@
-## Courses
+## Course
 
 
 ```
@@ -7,6 +7,10 @@
   name: String,             - course name
   description: String,      - facility description
   address: String           - short address (City, ST)
+  location: {
+    type: [Number],
+    index: '2d'
+  }
 }
 ```
 
