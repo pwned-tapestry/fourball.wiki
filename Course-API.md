@@ -19,18 +19,18 @@ location: {
 <br></br>
 
 #### GET
-###### List all courses
+##### List all courses
 
 ```
 /api/course
 ```
-##### Response
+###### Response
 ```
 (error, courses)
 ```
 <br></br>
 
-###### Retrieve one course
+##### Retrieve one course
 ```
 /api/course/:id
 ```
@@ -38,14 +38,14 @@ Parameter | Description
 --------- | -----------
 id | _id value for golf course
 
-##### Response
+###### Response
 ```
 (error, course)
 ```
 <br></br>
 
 #### POST
-###### List courses within a given radius of mobile phone(up to a specified maximum number of courses)
+##### List courses within a given radius of mobile phone(up to a specified maximum number of courses)
 
 ```
 /api/course/sortedCourses
@@ -57,13 +57,13 @@ miles | radius in which to search for courses
 limit | the maximum number of courses to return in the response
 coordinates | a 2d array with the geospatial coordinates of the user's mobile phone
 
-##### Response
+###### Response
 ```
 (error, course[s])
 ```
 <br></br>
 
-###### Create a course
+##### Create a course
 ```
 /api/course
 ```
@@ -74,14 +74,14 @@ coordinates | a 2d array with the geospatial coordinates of the user's mobile ph
 | description | String - Short description of facility |
 | address | String - Short address (City, ST) |
 
-##### Response
+###### Response
 ```
 (error, newCourse)
 ```
 <br></br>
 
 #### PUT
-###### Update a course
+##### Update a course
 ```
 /api/course/:id
 ```
@@ -92,7 +92,7 @@ coordinates | a 2d array with the geospatial coordinates of the user's mobile ph
 | [description] | String - new description |
 | [address] | String - new address |
 
-##### Response
+###### Response
 ```
 (error, Number of rows changed)
 ```
