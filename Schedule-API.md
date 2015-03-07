@@ -21,12 +21,12 @@ TeeTime:
 <br></br>
 
 #### GET
-###### List all schedules for all courses
+##### List all schedules for all courses
 ```
 /api/schedule
 
 ```
-##### Returns
+###### Returns
 
 ```
 (error, schedules)
@@ -34,7 +34,7 @@ TeeTime:
 
 <br></br>
 
-###### List all schedules for a course on given date
+##### List all schedules for a course on given date
 ```
 /api/schedule/:id/:date
 ```
@@ -42,13 +42,14 @@ TeeTime:
 | ---------- | ----------- |
 | :id | [Param] ObjectId    - CourseId |
 | :date | [Param] String    - date in 'MMDDYYYY' format|
-##### Returns
+
+###### Returns
 ```
 (error, schedule)
 ```
 <br></br>
 
-###### List all schedules for a course on given date between a start and end time
+##### List all schedules for a course on given date between a start and end time
 ```
 /api/schedule/:id/:date/:start/:end
 ```
@@ -58,14 +59,14 @@ TeeTime:
 | :date | [Param] String    - date in 'MMDDYYYY' format|
 | :start | [Param] String   - start time in 'HHMM' format|
 | :end | [Param] String     - end time in 'HHMM' format|
-##### Returns
+###### Returns
 ```
 (error, schedule)
 ```
 <br></br>
 
 #### POST
-###### Create a new daily course schedule
+##### Create a new daily course schedule
 ```
 /api/schedule
 ```
@@ -77,13 +78,13 @@ TeeTime:
 | end | String - last possible teetime in 'HHMM' format |
 | interval | Number - time in minutes betweeen teetimes |
 
-##### Returns
+###### Returns
 ```
 (error, schedule object with populated teetimes)
 ```
 <br></br>
 
-###### Send a confirmation SMS using the Twilio API
+##### Send a confirmation SMS using the Twilio API
 ```
 /api/schedule/twilioConfirmation
 ```
@@ -92,7 +93,7 @@ TeeTime:
 | firstName | String - first name of mobile app user |
 | cell | String - cell phone of mobile app user |
 
-##### Returns
+###### Returns
 ```
 (error, "Twillio confirmation message sent.")
 ```
