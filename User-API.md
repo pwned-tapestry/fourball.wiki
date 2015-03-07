@@ -1,4 +1,4 @@
-## Users
+## User
 
 ```
 {
@@ -11,25 +11,30 @@
 <br></br>
 
 #### GET
-###### List all users
+##### List all users
 ```
 /api/user
 ```
-##### Response
+###### Response
 ```
-(error, user[s])
+(error, users)
 ```
 
 <br></br>
 
-###### List one user
+##### List one user
 ```
 /api/user/:cell
 ```
+###### Response
+```
+(error, user)
+```
+
 <br></br>
 
 #### POST
-###### Create a user
+##### Create a user
 ```
 /api/user
 ```
@@ -38,14 +43,14 @@
 | cell | String - cell number |
 | first | String - first name |
 
-##### Response
+###### Response
 ```
 (error, newUser)
 ```
 <br></br>
 
 #### PUT
-###### Update a user
+##### Update a user
 ```
 /api/user/:cell
 ```
@@ -55,7 +60,7 @@
 | [cell] | String - new cell number |
 | [first] | String - new first name |
 
-##### Response
+###### Response
 ```
 (error, number of rows changed)
 ```
