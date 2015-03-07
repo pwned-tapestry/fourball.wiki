@@ -54,6 +54,8 @@ Redirects to confirmation page
 ```
 (error, schedule)
 ```
+<br></br>
+
 ###### Send SMS with confirmation link to friends
 ```
 /inviteLinks
