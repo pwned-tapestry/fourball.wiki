@@ -26,6 +26,7 @@ TeeTimes:
       numPlayers: Number - defaults to 4
     }
 ```
+<br></br>
 
 ###### Confirm invited player's acceptance after clicking on SMS invite link
 
