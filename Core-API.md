@@ -44,3 +44,12 @@ Redirects to confirmation page
 /bookteetime
 ```
 
+| Field name | Description |
+| ---------- | ----------- |
+| teetimeId | String - Tee Time Id |
+| cell | String - Cell phone number of mobile app user |
+
+##### Response
+```
+(error, schedule)
+```
