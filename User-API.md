@@ -10,13 +10,17 @@
 ```
 
 #### GET
+###### List all users
 ```
 /api/user
-/api/user/:cell
 ```
-##### Returns
+##### Response
 (error, user[s])
 
+###### List one user
+```
+/api/user/:cell
+```
 #### POST
 ```
 /api/user
