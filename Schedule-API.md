@@ -26,7 +26,7 @@ TeeTime:
 /api/schedule
 
 ```
-###### Returns
+###### Response
 
 ```
 (error, schedules)
@@ -43,7 +43,7 @@ TeeTime:
 | :id | [Param] ObjectId    - CourseId |
 | :date | [Param] String    - date in 'MMDDYYYY' format|
 
-###### Returns
+###### Response
 ```
 (error, schedule)
 ```
@@ -59,7 +59,8 @@ TeeTime:
 | :date | [Param] String    - date in 'MMDDYYYY' format|
 | :start | [Param] String   - start time in 'HHMM' format|
 | :end | [Param] String     - end time in 'HHMM' format|
-###### Returns
+
+###### Response
 ```
 (error, schedule)
 ```
@@ -78,7 +79,7 @@ TeeTime:
 | end | String - last possible teetime in 'HHMM' format |
 | interval | Number - time in minutes betweeen teetimes |
 
-###### Returns
+###### Response
 ```
 (error, schedule object with populated teetimes)
 ```
@@ -93,7 +94,7 @@ TeeTime:
 | firstName | String - first name of mobile app user |
 | cell | String - cell phone of mobile app user |
 
-###### Returns
+###### Response
 ```
 (error, "Twillio confirmation message sent.")
 ```
