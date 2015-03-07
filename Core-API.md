@@ -1,11 +1,11 @@
 #### GET
-###### List all schedules with available tee times
+##### List all schedules with available tee times
 
 ```
 /api/coursesWithTeeTimes
 ```
 
-##### Response
+###### Response
 ```
 {
   _id: ObjectId
@@ -28,20 +28,20 @@ TeeTimes:
 ```
 <br></br>
 
-###### Confirm invited player's acceptance after clicking on SMS invite link
+##### Confirm invited player's acceptance after clicking on SMS invite link
 
 ```
 /api/teetimes/:teetimeId/:cell
 ```
 
-##### Response
+###### Response
 Redirects to confirmation page
 ```
 /courseInput/confirm.html
 ```
 <br></br>
 #### POST
-###### Create a tee time reservation
+##### Create a tee time reservation
 ```
 /bookteetime
 ```
@@ -51,13 +51,13 @@ Redirects to confirmation page
 | teetimeId | String - Tee Time Id |
 | cell | String - Cell phone number of mobile app user |
 
-##### Response
+###### Response
 ```
 (error, schedule)
 ```
 <br></br>
 
-###### Send SMS with confirmation link to friends
+##### Send SMS with confirmation link to friends
 ```
 /inviteLinks
 ```
@@ -67,7 +67,7 @@ Redirects to confirmation page
 | teetimeId | String - Tee Time Id |
 | cells | [String] Array of cell phone numbers of invited players|
 
-##### Response
+###### Response
 ```
 ("Invite links sent to friends by Twillio.")
 ```
