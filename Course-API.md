@@ -74,6 +74,7 @@ coordinates | a 2d array with the geospatial coordinates of the user's mobile ph
 ```
 
 #### PUT
+###### Update a course
 ```
 /api/course/:id
 ```
