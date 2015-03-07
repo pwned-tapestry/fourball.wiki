@@ -24,7 +24,6 @@ location: {
 /api/course
 ```
 ##### Response
-
 ```
 (error, courses)
 ```
@@ -36,8 +35,12 @@ Parameter | Description
 --------- | -----------
 id | _id value for golf course
 
-#### POST
+##### Response
 ```
+(error, course)
+```
+
+#### POST
 ###### List courses within a given radius of mobile phone(up to a specified maximum number of courses)
 
 ```
