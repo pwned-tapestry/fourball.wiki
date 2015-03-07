@@ -16,7 +16,9 @@
 /api/user
 ```
 ##### Response
+```
 (error, user[s])
+```
 
 <br></br>
 
