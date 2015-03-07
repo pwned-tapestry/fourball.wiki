@@ -16,6 +16,7 @@ location: {
     index: '2d'          - '2d coordinate' allows querying and store geoJSON, 
   }
 ```
+<br></br>
 
 #### GET
 ###### List all courses
@@ -27,6 +28,8 @@ location: {
 ```
 (error, courses)
 ```
+<br></br>
+
 ###### Retrieve one course
 ```
 /api/course/:id
@@ -39,6 +42,7 @@ id | _id value for golf course
 ```
 (error, course)
 ```
+<br></br>
 
 #### POST
 ###### List courses within a given radius of mobile phone(up to a specified maximum number of courses)
@@ -57,6 +61,8 @@ coordinates | a 2d array with the geospatial coordinates of the user's mobile ph
 ```
 (error, course[s])
 ```
+<br></br>
+
 ###### Create a course
 ```
 /api/course
@@ -72,6 +78,7 @@ coordinates | a 2d array with the geospatial coordinates of the user's mobile ph
 ```
 (error, newCourse)
 ```
+<br></br>
 
 #### PUT
 ###### Update a course
