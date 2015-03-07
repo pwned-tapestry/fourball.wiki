@@ -28,16 +28,21 @@ location: {
 ```
 (error, courses)
 ```
-/api/course/:id              - get course by id
+###### Retrieve one course
+```
+/api/course/:id
+```
+Parameter | Description
+--------- | -----------
+id | _id value for golf course
+
+
+```
 /api/course/sortedCourses    - expects request.body, an object:
                              {miles: num, limit: num, coordinates [num, num]}; 
                              returns JSON, in an ordered array, with
                              "limit" courses within "miles" miles, from the specified coordinate.
 ```
-
-Parameter | Description
---------- | -----------
-id | _id value for golf course
 
 ##### Returns
 
