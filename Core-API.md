@@ -5,7 +5,7 @@
 /api/coursesWithTeeTimes
 ```
 
-##### Returns
+##### Response
 ```
 {
   _id: ObjectId
@@ -27,7 +27,7 @@ TeeTimes:
     }
 ```
 
-###### Confirms invited player's acceptance after clicking on SMS invite link
+###### Confirm invited player's acceptance after clicking on SMS invite link
 
 ```
 /api/teetimes/:teetimeId/:cell
@@ -37,4 +37,9 @@ TeeTimes:
 Redirects to confirmation page
 ```
 /courseInput/confirm.html
+```
+#### POST
+###### Create a tee time reservation
+```
+/bookteetime
 ```
