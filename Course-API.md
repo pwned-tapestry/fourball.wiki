@@ -24,7 +24,7 @@ location: {
 ```
 /api/course
 ```
-##### Returns
+##### Response
 ```
 (error, courses)
 ```
@@ -36,15 +36,21 @@ Parameter | Description
 --------- | -----------
 id | _id value for golf course
 
+#### POST
+```
+###### List courses within a given radius of mobile phone(up to a specified maximum number of courses)
 
 ```
-/api/course/sortedCourses    - expects request.body, an object:
-                             {miles: num, limit: num, coordinates [num, num]}; 
-                             returns JSON, in an ordered array, with
-                             "limit" courses within "miles" miles, from the specified coordinate.
+/api/course/sortedCourses
 ```
 
-##### Returns
+Name | Description
+--------- | -----------
+miles | radius in which to search for courses
+limit | the maximum number of courses to return in the response
+coordinates | a 2d array with the geospatial coordinates of the user's mobile phone
+
+##### Response
 
 (error, course[s])
 
