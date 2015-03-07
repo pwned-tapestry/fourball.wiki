@@ -8,6 +8,7 @@
   last: String      - Last name
 }
 ```
+<br></br>
 
 #### GET
 ###### List all users
@@ -17,10 +18,14 @@
 ##### Response
 (error, user[s])
 
+<br></br>
+
 ###### List one user
 ```
 /api/user/:cell
 ```
+<br></br>
+
 #### POST
 ###### Create a user
 ```
@@ -35,6 +40,7 @@
 ```
 (error, newUser)
 ```
+<br></br>
 
 #### PUT
 ###### Update a user
