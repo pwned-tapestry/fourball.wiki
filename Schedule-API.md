@@ -18,6 +18,7 @@ TeeTime:
     }
 ```
 * TeeTime.reserved = false when available true when booked
+<br></br>
 
 #### GET
 ###### List all schedules for all courses
@@ -31,6 +32,7 @@ TeeTime:
 (error, schedules)
 ```
 
+<br></br>
 
 ###### List all schedules for a course on given date
 ```
@@ -44,7 +46,7 @@ TeeTime:
 ```
 (error, schedule)
 ```
-
+<br></br>
 
 ###### List all schedules for a course on given date between a start and end time
 ```
@@ -60,6 +62,7 @@ TeeTime:
 ```
 (error, schedule)
 ```
+<br></br>
 
 #### POST
 ###### Create a new daily course schedule
@@ -78,7 +81,7 @@ TeeTime:
 ```
 (error, schedule object with populated teetimes)
 ```
-
+<br></br>
 
 ###### Send a confirmation SMS using the Twilio API
 ```
