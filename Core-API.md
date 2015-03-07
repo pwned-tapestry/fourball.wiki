@@ -38,6 +38,7 @@ Redirects to confirmation page
 ```
 /courseInput/confirm.html
 ```
+<br></br>
 #### POST
 ###### Create a tee time reservation
 ```
