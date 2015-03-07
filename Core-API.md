@@ -16,7 +16,7 @@
   teetimes: [TeeTimes]
 ```
 ```
-TeeTime:
+TeeTimes:
     {
       _id: ObjectId
       time: String - teetime in'HHMM's
@@ -25,4 +25,16 @@ TeeTime:
       players: [String] - array of mobile phone numbers of invited players
       numPlayers: Number - defaults to 4
     }
+```
+
+###### List all schedules with available tee times
+
+```
+/api/teetimes/:teetimeId/:cell
+```
+
+##### Response
+Redirects to confirmation page
+```
+/courseInput/confirm.html
 ```
